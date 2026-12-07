@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超凡影业精选短剧 | 品牌官网·精品短剧出品与发行</title>
+<meta name="description" content="超凡影业精选短剧专注都市情感、悬疑推理与现实主义题材短剧出品，提供精选片单、幕后解析、观众口碑与发行合作，打造有温度的短剧品牌内容。">
+<meta name="keywords" content="超凡影业精选短剧,短剧出品,精品短剧,都市情感短剧,悬疑短剧,短剧发行">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4bd8;
+  --brand-deep:#1e2f8f;
+  --brand-soft:#e8ecff;
+  --accent:#f2a13b;
+  --ink:#1a1d2b;
+  --ink-2:#495066;
+  --ink-3:#7b8299;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,45,120,.10);
+  --shadow-sm:0 4px 14px rgba(31,45,120,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-alt{background:var(--white)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:.8rem;font-weight:600;
+}
+.lead{color:var(--ink-2);font-size:1.03rem;max-width:62ch}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  min-height:66px;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--ink)}
+.brand:hover{text-decoration:none;color:var(--brand-deep)}
+.brand-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#6c7bf0 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.brand small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-3);letter-spacing:.08em}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;margin-block:0;
+}
+.nav-links a{
+  display:block;padding:.5rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(242,161,59,.18),transparent 65%),
+    linear-gradient(160deg,#eef1ff 0%,#f6f7fc 55%,#ffffff 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;gap:clamp(1.6rem,4vw,3rem);grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{margin-bottom:.5rem}
+.hero h1 span{color:var(--brand)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.82rem;background:var(--white);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .8rem;color:var(--ink-2);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.72rem 1.35rem;font-weight:600;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-14px;background:var(--white);
+  border:1px solid var(--line);border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow-sm);font-size:.82rem;color:var(--ink-2);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.05rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-deep)}
+.stat span{font-size:.83rem;color:var(--ink-3)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d0ee}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.74rem;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:6px;padding:.14rem .55rem;margin-right:.35rem;margin-bottom:.45rem;
+}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-3)}
+.icon-btn{
+  background:var(--bg);border:1px solid var(--line);border-radius:9px;
+  padding:.34rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.icon-btn:hover,.icon-btn:focus-visible{background:var(--brand-soft);color:var(--brand-deep);border-color:#c3ccf2}
+.icon-btn.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn[data-liked="1"]{color:#c8791c;border-color:#f0d5ae;background:#fdf3e4}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.38rem .95rem;font-size:.87rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.85rem;color:var(--ink-3);margin-left:auto}
+.hidden{display:none !important}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-sm);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:0 0 1.2rem}
+.checklist li{position:relative;padding-left:1.8rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;
+  background:var(--brand-soft);color:var(--brand);border-radius:6px;
+  display:grid;place-items:center;font-size:.75rem;font-weight:800;
+}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;box-shadow:var(--shadow-sm);position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.1em;
+}
+.step h3{font-size:1.05rem;margin:.5rem 0 .35rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* quote */
+.quote{
+  background:linear-gradient(150deg,var(--brand-deep),#3a4fc4 70%,#5a6ce0);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  box-shadow:var(--shadow);
+}
+.quote h2{color:#fff}
+.quote p{color:#dfe4ff}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:1.6rem}
+.quote-card{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1.1rem}
+.quote-card p{font-size:.92rem;margin-bottom:.8rem;color:#eef1ff}
+.quote-card cite{font-style:normal;font-size:.82rem;color:#c3cdf5}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--white)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1.05rem 1.2rem;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:var(--bg)}
+.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* footer */
+.site-footer{background:#141a33;color:#c3c9e2;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c3c9e2;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.footer-list{list-style:none;padding:0;margin:0}
+.footer-list li{margin-bottom:.5rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8f97b8;
+}
+.copy-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.copy-row .btn{padding:.5rem 1rem;font-size:.84rem}
+.site-footer .btn-ghost{background:transparent;color:#dfe4ff;border-color:rgba(255,255,255,.28)}
+.site-footer .btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#141a33;color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:99;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:24px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-sm);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,22,45,.55);z-index:100;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:var(--white);border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow);position:relative;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p,.modal li{font-size:.92rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--bg);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;color:var(--ink-2);font-size:1rem;
+}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .quote-grid{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1;max-width:520px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem;
+    box-shadow:0 12px 22px rgba(31,45,120,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem}
+  .grid-3,.grid-2,.split,.footer-grid{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .filter-note{margin-left:0;width:100%}
+  .hero-badge{position:static;margin-top:.9rem;display:inline-block}
+  .footer-bottom{flex-direction:column}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" aria-label="超凡影业精选短剧 首页">
+      <span class="brand-mark" aria-hidden="true">超</span>
+      <span>超凡影业精选短剧<small>CHANGFAN PICTURES · SELECTED SHORT DRAMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">品牌简介</a></li>
+      <li><a href="#works">精选片单</a></li>
+      <li><a href="#craft">创作方法</a></li>
+      <li><a href="#voices">观众口碑</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">合作联系</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">精品短剧出品 · 内容发行 · 城市取景</span>
+        <h1 id="hero-title"><span>超凡影业精选短剧</span>，以短篇幅讲好一个完整故事</h1>
+        <p class="lead">超凡影业精选短剧长期深耕单集 8 至 15 分钟的竖屏与横屏叙事，围绕都市情感、悬疑推理与现实主义三条主线建立稳定创作班底。我们不追逐流量口号，而是把预算集中在剧本打磨、演员表演与声音设计上，让每一部精选短剧都能在第一分钟抓住观众，在最后一分钟留下余味。</p>
+        <ul class="hero-tags">
+          <li>都市情感单元</li>
+          <li>悬疑推理系列</li>
+          <li>现实主义题材</li>
+          <li>竖屏电影感</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">查看精选片单</a>
+          <a class="btn btn-ghost" href="#contact">提交发行合作</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="超凡影业精选短剧放映厅内观影氛围与银幕光影" width="1000" height="750" loading="eager">
+        <figcaption class="hero-badge"><strong>36 部</strong>年度精选短剧已上线</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats" role="list" aria-label="品牌数据概览">
+        <div class="stat" role="listitem"><b>2019</b><span>品牌内容团队组建</span></div>
+        <div class="stat" role="listitem"><b>128 集</b><span>累计上线精选短剧集数</span></div>
+        <div class="stat" role="listitem"><b>9.1 分</b><span>观众口碑最高作品评分</span></div>
+        <div class="stat" role="listitem"><b>14 城</b><span>取景覆盖城市数量</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">品牌简介</span>
+        <h2 id="intro-title">超凡影业精选短剧是怎样一家内容团队</h2>
+        <p>超凡影业精选短剧起步于一间小型剪辑工作室，最初只为导演朋友的短片做后期。几年下来，团队逐渐形成一套稳定的判断标准：一个故事是否值得拍成短剧，取决于它能否在极短的时长里完成人物关系的翻转，而不是取决于它有多少反转噱头。今天，超凡影业精选短剧承担从选题策划、编剧孵化、拍摄制作到平台发行的完整链路，并为独立创作者开放联合出品通道。</p>
+        <p>我们坚持三个不那么讨巧的做法：剧本必须经过至少三轮围读；每部短剧的现场同期声保留率不低于 60%；所有精选短剧上线前都要通过内部无提示试看，观众若在第二分钟仍未理解人物处境，剧本就要返工。这些规则让制作周期变长，却让作品经得起反复回看。</p>
+        <ul class="checklist">
+          <li>自有编剧小组与导演库，选题每月评审一次</li>
+          <li>4K 拍摄 + 双版本调色，兼容横屏与竖屏分发</li>
+          <li>声音设计与配乐全流程自建，避免模板化音效</li>
+          <li>上线后 30 天口碑复盘，沉淀为下一部作品的改进项</li>
+        </ul>
+        <a class="btn btn-ghost" href="#craft">了解创作方法</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="超凡影业精选短剧后期制作间内的剪辑台与调色屏幕" width="900" height="720" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section section-alt" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <span class="eyebrow">精选片单</span>
+      <h2 id="works-title">值得一看的超凡影业精选短剧</h2>
+      <p class="lead">以下作品按题材分类，均已完成版权登记与平台上线。点击标签可快速筛选，收藏与点赞会即时记录在当前页面状态中。</p>
+
+      <div class="filter-bar" role="group" aria-label="按题材筛选精选短剧">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市情感</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑推理</button>
+        <button class="chip" data-filter="现实" aria-pressed="false">现实主义</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">当前显示 6 部作品</span>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-tags="都市">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="都市情感短剧《晚风递信》中黄昏下的城市街角" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">都市情感</span><span class="tag">12 集</span>
+            <h3>《晚风递信》</h3>
+            <p>一封被误投的旧信，让两段错位的亲情在三十六小时内重新接上。全片以城市夜班公交为叙事支点，把都市孤独拍出温度。</p>
+            <div class="card-meta">
+              <span>口碑 8.9 · 横屏</span>
+              <button class="icon-btn" data-like aria-pressed="false">♡ 点赞 <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="悬疑推理短剧《第七码头》中暗光下的码头货箱" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">悬疑推理</span><span class="tag">10 集</span>
+            <h3>《第七码头》</h3>
+            <p>一名夜班调度员在监控回放里发现时间缺口，线索指向十年前一桩旧案。推理链条严丝合缝，最后一集反转不靠巧合。</p>
+            <div class="card-meta">
+              <span>口碑 9.1 · 竖屏</span>
+              <button class="icon-btn" data-like aria-pressed="false">♡ 点赞 <b>342</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="现实">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="现实主义短剧《一张旧票根》中老剧场座椅与舞台侧光" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">现实主义</span><span class="tag">8 集</span>
+            <h3>《一张旧票根》</h3>
+            <p>县城小剧场的最后一夜，两位多年未见的搭档为一台即将停演的戏重新排练。表演克制，台词留白，被观众称为最安静的一部精选短剧。</p>
+            <div class="card-meta">
+              <span>口碑 8.7 · 横屏</span>
+              <button class="icon-btn" data-like aria-pressed="false">♡ 点赞 <b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="都市情感短剧《深夜食单》里深夜小馆暖色灯光与餐台" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">都市情感</span><span class="tag">14 集</span>
+            <h3>《深夜食单》</h3>
+            <p>一间只在凌晨营业的小馆，每集由一道菜带出一位熟客的隐秘难处。美食只是切口，人物选择才是真正的主菜。</p>
+            <div class="card-meta">
+              <span>口碑 8.8 · 竖屏</span>
+              <button class="icon-btn" data-like aria-pressed="false">♡ 点赞 <b>215</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="悬疑推理短剧《雾里回廊》中山间浓雾与旧式回廊" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">悬疑推理</span><span class="tag">9 集</span>
+            <h3>《雾里回廊》</h3>
+            <p>一处山间旧疗养院，七个互不相识的人被同一场雾困住。剧本用大量日常细节搭建不安感，而非依赖音效惊吓。</p>
+            <div class="card-meta">
+              <span>口碑 8.6 · 横屏</span>
+              <button class="icon-btn" data-like aria-pressed="false">♡ 点赞 <b>183</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="现实">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="现实主义短剧《向北三站》中清晨公路与远行背包" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">现实主义</span><span class="tag">11 集</span>
+            <h3>《向北三站》</h3>
+            <p>一位中年骑手为兑现多年前的承诺，骑摩托车穿越三座城市。沿途遇见的普通人，拼出一张真实的当代生活切片。</p>
+            <div class="card-meta">
+              <span>口碑 9.0 · 横屏</span>
+              <button class="icon-btn" data-like aria-pressed="false">♡ 点赞 <b>271</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section class="section" id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <span class="eyebrow">创作方法</span>
+      <h2 id="craft-title">一部精选短剧从选题到上线的四道关</h2>
+      <p class="lead">超凡影业精选短剧把制作流程拆成可复用的四步。流程稳定，意味着创作者可以把精力放在人物与台词上，而不是反复应付临时变更。</p>
+      <div class="process">
+        <div class="step">
+          <h3>选题评审</h3>
+          <p>每月汇总二十余个故事提案，用一页纸说清主角目标、障碍与代价。无法在一页纸内讲明白的提案，先放回孵化池。</p>
+        </div>
+        <div class="step">
+          <h3>剧本围读</h3>
+          <p>编剧、导演与主演围读三轮，逐句删减解释性台词。精选短剧的时长不允许角色替观众做总结，信息必须藏在动作里。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄与声音</h3>
+          <p>4K 双机拍摄，现场保留同期声。雨声、脚步、翻阅纸张的细响都会进入终混，让竖屏观看也有沉浸的听觉空间。</p>
+        </div>
+        <div class="step">
+          <h3>试看与复盘</h3>
+          <p>上线前进行无提示试看，记录观众在第几分钟失去兴趣。复盘结论写入制作手册，成为下一部精选短剧的起点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section section-alt" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <span class="eyebrow">观众口碑</span>
+      <h2 id="voices-title">观众怎么评价超凡影业精选短剧</h2>
+      <div class="quote">
+        <h2 style="font-size:clamp(1.2rem,2.4vw,1.6rem)">来自放映会与线上评论的三段记录</h2>
+        <p>我们在十四个城市办过小规模放映会，也在平台评论区收集反馈。以下三段来自不同观看场景，未经改写。</p>
+        <div class="quote-grid">
+          <div class="quote-card">
+            <p>“《第七码头》我连刷两遍，第二遍才发现第一集里那个空镜头已经埋了答案。短剧能拍到这个密度，确实少见。”</p>
+            <cite>—— 悬疑剧爱好者 · 线上评论</cite>
+          </div>
+          <div class="quote-card">
+            <p>“《一张旧票根》后半段几乎没配乐，就靠两个人在空剧场里对话，我看完坐了很久。这是我今年看过最不着急的短剧。”</p>
+            <cite>—— 观众 · 城市放映会</cite>
+          </div>
+          <div class="quote-card">
+            <p>“我在通勤路上看的《深夜食单》，每集十几分钟，刚好一段地铁。看着看着会想起自己常去的那家小店。”</p>
+            <cite>—— 竖屏观众 · 平台留言</cite>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <span class="eyebrow">动态与解析</span>
+      <h2 id="news-title">近期精选短剧相关动态</h2>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">题材观察</span>
+            <h3>短剧叙事正在变“慢”</h3>
+            <p>越来越多精选短剧开始减少强刺激剪辑，把时间还给表演。观众对“三分钟一个反转”的耐受度在下降，真实的人物动机重新成为留住观众的关键。</p>
+            <div class="card-meta"><span>内容组 · 观察笔记</span><button class="icon-btn" data-collect>☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">幕后</span>
+            <h3>竖屏也能有电影感</h3>
+            <p>在《深夜食单》的拍摄中，摄影组改用更宽的镜头与更低的机位，让竖屏画面保留空间关系。灯光上减少顶光，用侧光塑造人物层次。</p>
+            <div class="card-meta"><span>制作组 · 技术手记</span><button class="icon-btn" data-collect>☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">发行</span>
+            <h3>精选短剧的多平台策略</h3>
+            <p>同一部精选短剧会针对横屏与竖屏分别输出版本，字幕位置、构图与节奏点均有差异。适配不是裁切，而是二次创作，这已成为发行的基础工作。</p>
+            <div class="card-meta"><span>发行组 · 行业解析</span><button class="icon-btn" data-collect>☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于超凡影业精选短剧的常见疑问</h2>
+      <div class="faq">
+        <details>
+          <summary>如何观看超凡影业精选短剧的完整片单？</summary>
+          <div class="faq-body">精选短剧已在主流视频平台上线，可按片名检索；同时我们会在每季度举办线下放映会，片单与场次通过品牌社群提前公布。</div>
+        </details>
+        <details>
+          <summary>独立创作者可以投稿吗？需要准备什么材料？</summary>
+          <div class="faq-body">可以。投稿需提供一页纸故事梗概、主要人物小传与前两集剧本。若已有成片，请附上未公开的观看链接。评审周期通常为三周，通过后会安排面谈。</div>
+        </details>
+        <details>
+          <summary>精选短剧的时长与形式有固定标准吗？</summary>
+          <div class="faq-body">单集时长通常在 8 至 15 分钟之间，集数 8 至 14 集。我们同时制作横屏与竖屏版本，具体以发行平台需求为准，但剧本不会因形式改变而削弱人物逻辑。</div>
+        </details>
+        <details>
+          <summary>品牌或机构可以申请联合出品或商务合作吗？</summary>
+          <div class="faq-body">欢迎。我们提供联合出品、场景植入与定制短剧三种合作方式。定制项目同样遵循选题评审与剧本围读流程，确保内容质量不因商务需求被稀释。</div>
+        </details>
+        <details>
+          <summary>片中取景地是否对外开放参观？</summary>
+          <div class="faq-body">拍摄场地多为实际生活场景，杀青后已归还使用方，不设固定参观通道。部分合作取景城市会在放映会期间组织限定导览，名额通过活动预告放出。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">合作联系</span>
+        <h2 id="contact-title">与超凡影业精选短剧一起做下一部作品</h2>
+        <p>无论你是写作者、导演、演员，还是希望以品牌身份参与内容共创，我们都愿意先听你把故事讲完。请简要说明项目类型、当前进度与期望合作方式，内容组会在一周内回复。</p>
+        <ul class="checklist">
+          <li>剧本投稿：一页纸梗概 + 前两集剧本</li>
+          <li>联合出品：项目计划书 + 预算框架</li>
+          <li>商务定制：品牌诉求 + 时间节点</li>
+          <li>媒体采访：选题方向 + 发稿平台</li>
+        </ul>
+        <div class="hero-cta">
+          <button class="btn btn-primary" id="openSubmit">打开投稿入口</button>
+          <button class="btn btn-ghost" data-copy>复制合作邮箱</button>
+        </div>
+        <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-3)">合作邮箱：partner@changfan-shortdrama.example</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=900&q=70" alt="超凡影业精选短剧团队围读剧本的会议场景" width="900" height="720" loading="lazy">
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>超凡影业精选短剧</h3>
+        <p style="font-size:.9rem;color:#a9b1d0">以短篇幅讲好完整故事。专注都市情感、悬疑推理与现实主义题材的精品短剧出品与发行，让每一分钟都有内容。</p>
+        <div class="copy-row">
+          <button class="btn btn-ghost" data-copy>复制本站链接</button>
+          <button class="btn btn-ghost" data-share>分享给朋友</button>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#works">精选片单</a></li>
+          <li><a href="#craft">创作方法</a></li>
+          <li><a href="#voices">观众口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul class="footer-list">
+          <li><a href="#works">都市情感短剧</a></li>
+          <li><a href="#works">悬疑推理短剧</a></li>
+          <li><a href="#works">现实主义短剧</a></li>
+          <li><a href="#news">行业解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul class="footer-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿与合作</a></li>
+          <li><a href="#contact">媒体采访</a></li>
+        </ul>
+        <p style="font-size:.85rem;color:#8f97b8;margin-top:.8rem">内容更新至 2026 年 12 月</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 超凡影业精选短剧 · 保留所有权利</span>
+      <span>本站内容为品牌展示用途，片单与数据以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" data-close aria-label="关闭投稿入口">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请将材料发送至合作邮箱，并在标题注明项目类型。我们更看重故事的完整度，而非包装的精美程度。</p>
+    <ul>
+      <li>剧本投稿：一页纸梗概 + 前两集剧本</li>
+      <li>成片投递：未公开观看链接 + 主创简介</li>
+      <li>联合出品：项目计划书 + 预算框架</li>
+    </ul>
+    <p style="margin-bottom:0">邮箱：<strong>partner@changfan-shortdrama.example</strong></p>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" data-close aria-label="关闭反馈窗口">✕</button>
+    <h3 id="reportTitle">感谢反馈</h3>
+    <p>你的反馈已记录，内容组会核查相关页面信息。若涉及版权或内容争议，我们会在三个工作日内回复。</p>
+    <p style="margin-bottom:0"><button class="btn btn-primary" data-close>我知道了</button></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "超凡影业精选短剧",
+  "alternateName": "CHANGFAN PICTURES SELECTED SHORT DRAMA",
+  "description": "超凡影业精选短剧专注都市情感、悬疑推理与现实主义题材的精品短剧出品与发行。",
+  "email": "partner@changfan-shortdrama.example",
+  "foundingDate": "2019",
+  "knowsAbout": ["精品短剧", "短剧出品", "短剧发行", "都市情感短剧", "悬疑推理短剧"],
+  "slogan": "以短篇幅讲好一个完整故事"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var key = chip.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var match = key === 'all' || card.getAttribute('data-tags').indexOf(key) > -1;
+        card.classList.toggle('hidden', !match);
+        if (match) count++;
+      });
+      filterNote.textContent = '当前显示 ' + count + ' 部作品';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var num = parseInt(numEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if (liked){
+        numEl.textContent = num - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.setAttribute('data-liked','0');
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+      } else {
+        numEl.textContent = num + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.setAttribute('data-liked','1');
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('已为这部精选短剧点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-collect]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该条动态' : '已取消收藏');
+    });
+  });
+
+  /* 复制 */
+  function copyText(text, tip){
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(tip); }, function(){ showToast(tip); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      showToast(tip);
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var isEmail = btn.textContent.indexOf('邮箱') > -1;
+      copyText(isEmail ? 'partner@changfan-shortdrama.example' : window.location.href,
+               isEmail ? '合作邮箱已复制' : '本站链接已复制');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (navigator.share){
+        navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+      } else {
+        copyText(window.location.href, '分享链接已复制，快去告诉朋友');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  function openModal(m){
+    m.classList.add('open');
+    var first = m.querySelector('[data-close]');
+    if (first) first.focus();
+  }
+  function closeAll(){
+    document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+  }
+  openSubmit.addEventListener('click', function(){ openModal(submitModal); });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if (e.target === m || e.target.hasAttribute('data-close')) closeAll();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeAll();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 联系区图片点击反馈（避免误触无响应） */
+  document.querySelectorAll('#news .card').forEach(function(card){
+    card.addEventListener('click', function(e){
+      if (e.target.closest('button')) return;
+      showToast('动态详情将在内容更新后开放');
+    });
+  });
+})();
+</script>
+</body>
+</html>
